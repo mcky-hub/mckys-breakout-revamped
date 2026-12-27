@@ -1,5 +1,11 @@
 # Mcky's Breakout Revamped
 
+## Play Online
+
+🎮 [Play Mcky's Breakout Revamped](https://mcky-hub.github.io/mckys-breakout-revamped/)
+
+Play directly in your browser. No download or installation required!
+
 **Version 1.01** · Smash bricks · Chain combos · Survive 10 levels
 
 A single-file, zero-dependency canvas brick-breaker. The entire game — graphics, synthesized
